@@ -271,3 +271,117 @@ content h1 {
 .icons ion-icon:hover {
   color: #ff7200;
 }
+/* 
+@media (max-width: 1024px) {
+  .navbar,
+  .content {
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .search {
+    margin-left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .menu ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menu ul li {
+    margin: 10px;
+  }
+
+  .form {
+    left: 50%;
+    transform: translateX(-50%);
+    top: auto;
+    margin-top: 40px;
+    position: relative;
+  }
+
+  .content h1 {
+    font-size: 40px;
+  }
+
+  .content .par {
+    font-size: 14px;
+    line-height: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu,
+  .search {
+    width: 100%;
+    text-align: center;
+  }
+
+  .menu ul {
+    flex-direction: column;
+  }
+
+  .form {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .form input,
+  .btnn {
+    width: 100%;
+  }
+
+  .content h1 {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .content .par {
+    padding: 0;
+    text-align: center;
+  }
+
+  .content .cn {
+    display: block;
+    margin: 20px auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 28px;
+    padding-left: 10px;
+  }
+
+  .btn,
+  .srch {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .form h2 {
+    font-size: 18px;
+  }
+
+  .icons ion-icon {
+    font-size: 24px;
+    padding-left: 10px;
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+} */
